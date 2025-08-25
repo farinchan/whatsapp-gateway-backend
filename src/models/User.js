@@ -40,6 +40,14 @@ const User = db.define('users', {
             notEmpty: true,
             len: [6, 255]
         }
+    },
+    resetPasswordToken: {
+        type: DataTypes.STRING,
+        allowNull: true
+    },
+    resetPasswordExpires: {
+        type: DataTypes.DATE,
+        allowNull: true
     }
 }, {
     freezeTableName: true,

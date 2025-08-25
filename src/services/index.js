@@ -1,9 +1,10 @@
 const authService = require('./authService');
 const userService = require('./userService');
-const todoService = require('./todoService');
+const emailService = require('./emailService');
 
 module.exports = {
     authService,
     userService,
-    todoService
+    emailService,
 };
+    

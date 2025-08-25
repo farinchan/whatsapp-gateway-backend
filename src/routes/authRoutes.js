@@ -32,4 +32,18 @@ router.post('/refresh', authMiddleware, authController.refreshToken);
  */
 router.post('/logout', authMiddleware, authController.logout);
 
+/**
+ * @route   POST /api/auth/forgot-password
+ * @desc    Send password reset email
+ * @access  Public
+ */
+router.post('/forgot-password', authController.forgotPassword);
+
+/**
+ * @route   POST /api/auth/reset-password
+ * @desc    Reset password with token
+ * @access  Public
+ */
+router.post('/reset-password', authController.resetPassword);
+
 module.exports = router;

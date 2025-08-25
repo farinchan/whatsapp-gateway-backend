@@ -10,6 +10,7 @@ require('dotenv').config();
 const routes = require('./routes');
 const { errorHandler, notFound } = require('./middleware');
 const { testConnection } = require('./config/database');
+const { emailService } = require('./services');
 
 // Create Express app
 const app = express();
@@ -72,5 +73,10 @@ app.use(errorHandler);
 
 // Test database connection
 testConnection();
+
+// Test email connection
+if (process.env.NODE_ENV === 'development') {
+    emailService.testConnection();
+}
 
 module.exports = app;

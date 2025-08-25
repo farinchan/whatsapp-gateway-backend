@@ -1,7 +1,6 @@
 const express = require('express');
 const authRoutes = require('./authRoutes');
 const userRoutes = require('./userRoutes');
-const todoRoutes = require('./todoRoutes');
 const exampleRoutes = require('./exampleRoutes');
 
 const router = express.Router();
@@ -9,7 +8,6 @@ const router = express.Router();
 // API Routes
 router.use('/auth', authRoutes);
 router.use('/users', userRoutes);
-router.use('/todos', todoRoutes);
 router.use('/example', exampleRoutes);
 
 // API Info endpoint
