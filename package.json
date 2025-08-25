@@ -1,0 +1,44 @@
+{
+  "name": "backend-starter",
+  "version": "1.0.0",
+  "description": "User Authentication JWT Rest API mysql",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farinchan/User-Auth-API-mysql.git"
+  },
+  "author": "Fajri Rinaldi Chan",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/farinchan/User-Auth-API-mysql/issues"
+  },
+  "homepage": "https://github.com/farinchan/User-Auth-API-mysql#readme",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.1",
+    "express": "^4.18.1",
+    "express-rate-limit": "^6.0.0",
+    "helmet": "^6.0.0",
+    "joi": "^17.6.0",
+    "jsonwebtoken": "^9.0.0",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^2.3.3",
+    "sequelize": "^6.28.0"
+  },
+  "devDependencies": {
+    "sequelize-cli": "^6.6.2",
+    "jest": "^29.0.0",
+    "supertest": "^6.0.0",
+    "nodemon": "^2.0.0"
+  }
+}
